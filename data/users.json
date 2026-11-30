@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-d7ffb84997130e27ea18e0ff",
+      "fullName": "Oluwatobi Igbosanu",
+      "username": "tobi17",
+      "email": "oluwatobiigbosanu@gmail.com",
+      "phone": "09163080326",
+      "passwordHash": "5401cd3fcf7c34c9739b753bfa141733:8c03b6fe2d1a6582c1e71e9ccf2692bf1dfdc2822b2815fecd1d1077472fc6707ecf0195d8f047acebf65c3497d0a69834fb92f67282e23ae58f12c8071f11fe",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-f4c499a3aa292817fe7dc524",
+      "createdAt": "2026-11-30T13:07:50.366Z",
+      "activatedAt": "2026-11-30T13:07:50.366Z"
+    },
+    {
       "id": "USER-f7d3ed8b78ce6a2ce201fb17",
       "fullName": "Faith Akinyomi",
       "username": "akinyomi",
