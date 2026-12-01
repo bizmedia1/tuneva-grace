@@ -167634,13 +167634,13 @@
       "lastTapAt": 0
     },
     "USER-9fac1079d2104f939ef98969": {
-      "balance": 24900,
+      "balance": 25000,
       "todayDate": "2026-12-01",
-      "todayEarnings": 2900,
-      "tapPoints": 62650,
-      "tapCount": 179,
-      "tapDailyPoints": 10150,
-      "tapDailyEarnings": 2900,
+      "todayEarnings": 3000,
+      "tapPoints": 63000,
+      "tapCount": 180,
+      "tapDailyPoints": 10500,
+      "tapDailyEarnings": 3000,
       "videoEarnings": 7000,
       "claimedVideos": [
         "seyi-vibes",
@@ -167831,9 +167831,18 @@
         "5dfe2b20-34bf-479f-baca-dca08c8d95ee",
         "7b0479df-f908-41bd-b07c-5eb808cded7d",
         "2487dd08-6c6b-43f5-9c18-1b6063c1b3b4",
-        "bdc3b9f2-94a1-4282-b67e-603f71518fad"
+        "bdc3b9f2-94a1-4282-b67e-603f71518fad",
+        "50034d17-198d-44a9-af70-c4e915bd116b"
       ],
       "history": [
+        {
+          "id": "50034d17-198d-44a9-af70-c4e915bd116b",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-12-01T12:17:33.984Z",
+          "currency": "NGN"
+        },
         {
           "id": "bdc3b9f2-94a1-4282-b67e-603f71518fad",
           "title": "Tap Rewards",
