@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-425947dfcfda2d0b0b54c7bf",
+      "fullName": "Abia Awesome",
+      "username": "awesome",
+      "email": "abiaawesome2024@gmail.com",
+      "phone": "07087851907",
+      "passwordHash": "eb17b8c12996fd2fe859154eb890ba9b:9d32c16d5b1ee25d7d7af36ce4b0cc91e0985ae6b109a9e65846939b7bc937d39223d89c80e6b0cba11c1d1cf8f38cc20796b109df8594658353daec68a09e09",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-df44c35c24868d50b630496b",
+      "createdAt": "2026-12-01T07:23:47.474Z",
+      "activatedAt": "2026-12-01T07:23:47.474Z"
+    },
+    {
       "id": "USER-d7ffb84997130e27ea18e0ff",
       "fullName": "Oluwatobi Igbosanu",
       "username": "tobi17",
