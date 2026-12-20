@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-a908e8c8b10b61e67b42aafa",
+      "fullName": "Stephen Adewoyin",
+      "username": "stephen",
+      "email": "stephenadewoyin67@gmail.com",
+      "phone": "09132128471",
+      "passwordHash": "588581fa7468ef0cd7269c0d8264a8f4:19718c05fe0e1a9f60d673eead4cb9891ee189562f6ac47797b035075f4fb3cf3c9311cbbbfa02491a29881e327c46f1b2fe8af2dc9761655f458a82446087d5",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-a5903feb1dc77e69c8f2f072",
+      "createdAt": "2026-12-20T15:38:10.740Z",
+      "activatedAt": "2026-12-20T15:38:10.740Z"
+    },
+    {
       "id": "USER-7c5924e444aec6952c3ec219",
       "fullName": "Fashugba moyinoluwa",
       "username": "moyin01",
