@@ -1,6 +1,18 @@
 {
   "users": [
     {
+      "id": "USER-52a23b4d815e64aaf4937f62",
+      "fullName": "Ibrahim Balogun",
+      "username": "damilolaibrahim",
+      "email": "damilolaibrahim211@gmail.com",
+      "phone": "07047031424",
+      "passwordHash": "ff610f8a587244beb01067873081f1e5:fe12b19ed9ea782385dabd2813925947bb456597121fc2f5e2f49eb3bbec12db4ec424794ebd0371642688808682d6c1b0aa63a2db05671580a548e7c59fc33c",
+      "status": "active",
+      "paymentId": "PAY-TUNEVA-3f9be56364d5d99a1bc2a3e9",
+      "createdAt": "2026-12-27T13:08:50.607Z",
+      "activatedAt": "2026-12-27T13:08:50.607Z"
+    },
+    {
       "id": "USER-a908e8c8b10b61e67b42aafa",
       "fullName": "Stephen Adewoyin",
       "username": "stephen",
